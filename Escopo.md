@@ -17,3 +17,29 @@ Esse projeto trata-se do desenvolvimento de um sistema de software composto por 
 ## Perfil do Cliente
 
 Médicos e residentes da área de anatomia patológica que podem utilizar as imagens para diagnósticos secundários, ensino e compartilhamento entre colegas de trabalho. 
+
+## Funcionalidades
+
+### Aplicativo Mobile
+
+* Obter fragmentos de imagens da lâmina histopatológica (limitada a uma área de amostra 3x3);
+
+* Obter dados relevantes para os metadados DICOM;
+
+* Enviar fragmentos de imagens e os dados para o servidor.
+
+* Retornar resultado da imagem composta.
+
+* Salvar Imagem Composta
+
+### Servidor Backend
+
+* Receber os fragmentos de imagem a partir do aplicativo mobile;
+
+* Acionar algoritmo Image Stitching para compor a imagem completa da área dos fragmentos das imagens;
+
+* Adicionar metadados à imagem para validar ao padrão DICOM;
+
+* Enviar imagem composta gerada para o aplicativo mobile;
+
+
